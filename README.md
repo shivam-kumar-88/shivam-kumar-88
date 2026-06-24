@@ -14,13 +14,13 @@ Currently pursuing AI/ML engineering with a focus on applied machine learning an
 
 ### Tech Stack
 
-Languages
+**Languages**
 Python · Java
 
-Data & ML
+**Data & ML**
 NumPy · Pandas · Machine Learning · Deep Learning
 
-Databases
+**Databases**
 MySQL · MsExcel
 
 ---
